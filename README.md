@@ -1,4 +1,4 @@
-Actualmente
+
 -  **Grova:** desarrollo y lanzamiento de mi aplicación Android de productividad y finanzas personales.
 -  **RoomSync:** desarrollo de control de habitaciones hospitalarias mediante tecnología infrarroja e IoT.
 -  **Gestión hospitalaria:** mejora de plataforma para administración de pacientes, procesos clínicos y financieros.(Laravel)
